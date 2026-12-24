@@ -1,0 +1,10 @@
+{
+  "name": "tshirt-fit-finder",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tshirt — find your right T-shirt size from height, weight, fit mood and real garment size charts.",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node tests/sizing.test.cjs && node tests/business.test.cjs && node tests/backend.test.cjs"
+  }
+}
